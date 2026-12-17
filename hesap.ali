@@ -1,0 +1,23 @@
+V "GNAT Lib v16"
+P ZX
+
+RN
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U hesap%b		hesap.adb		aa44d8f5 NE OO PK
+
+U hesap%s		hesap.ads		8bea34ff EE NE OO PK
+
+D hesap.ads		20261215220430 8bea34ff hesap%s
+D hesap.adb		20261215220749 21aeec0a hesap%b
+D system.ads		20260810200446 e2b7c99d system%s
+G a e
+G c Z s b [topla hesap 4 15 none]
+X 1 hesap.ads
+2K9*Hesap 10l5 10e10 2|3b14 12l5 12t10
+3I13*Sinir{integer} 5r24 6r24 2|5r25 6r25
+4U15*Topla 5>10 6>10 7<10 2|4b15 11l9 11t14
+5i10 Sayi_Bir{3I13} 8r17 9r26 2|5b10 10r18
+6i10 Sayi_Iki{3I13} 8r28 9r37 2|6b10 10r29
+7i10 Sonuc{integer} 9r18 2|7b10 10m9
+

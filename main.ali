@@ -1,0 +1,74 @@
+V "GNAT Lib v16"
+M P W=b
+P ZX
+
+RN
+RV NO_IO
+RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
+
+U main%b		main.adb		20ed0680 NE OO SU
+W ada%s			ada.ads			ada.ali
+W ada.integer_text_io%s	a-inteio.ads		a-inteio.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W hesap%s		hesap.adb		hesap.ali
+Z system.img_int%s	s-imgint.ads		s-imgint.ali
+
+D ada.ads		20260810200446 76789da1 ada%s
+D a-except.ads		20260810200446 8699d7ff ada.exceptions%s
+D a-inteio.ads		20260810200446 f64b89a4 ada.integer_text_io%s
+D a-ioexce.ads		20260810200446 40018c65 ada.io_exceptions%s
+D a-stream.ads		20260810200446 cb01a8f8 ada.streams%s
+D a-string.ads		20260810200446 90ac6797 ada.strings%s
+D a-sttebu.ads		20260810200446 f1ad67a2 ada.strings.text_buffers%s
+D a-stuten.ads		20260810200446 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20260810200446 2dbf449c ada.tags%s
+D a-textio.ads		20260810200446 34ef47de ada.text_io%s
+D a-tiinio.ads		20260810200446 76699c8f ada.text_io.integer_io%s
+D a-unccon.ads		20260810200446 0e9b276f ada.unchecked_conversion%s
+D hesap.ads		20261215220430 8bea34ff hesap%s
+D interfac.ads		20260810200446 9111f9c1 interfaces%s
+D i-cstrea.ads		20260810200446 ffd01b9d interfaces.c_streams%s
+D main.adb		20261215220300 69a3fc05 main%b
+D system.ads		20260810200446 e2b7c99d system%s
+D s-crtl.ads		20260810200446 823b6536 system.crtl%s
+D s-exctab.ads		20260810200446 91bef6ef system.exception_table%s
+D s-ficobl.ads		20260810200446 dc5161d4 system.file_control_block%s
+D s-imagei.ads		20260810200446 11a376a2 system.image_i%s
+D s-imgint.ads		20260810200446 86836590 system.img_int%s
+D s-parame.ads		20260810200446 a1aeab5c system.parameters%s
+D s-putima.ads		20260810200446 1b989439 system.put_images%s
+D s-secsta.ads		20260810200446 578279f5 system.secondary_stack%s
+D s-soflin.ads		20260810200446 5d88fdea system.soft_links%s
+D s-stache.ads		20260810200446 0b81c1fe system.stack_checking%s
+D s-stalib.ads		20260810200446 1c9580f6 system.standard_library%s
+D s-stoele.ads		20260810200446 ccded4e8 system.storage_elements%s
+D s-traent.ads		20260810200446 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20260810200446 fa2a7f59 system.unsigned_types%s
+D s-wchcon.ads		20260810200446 d9032363 system.wch_con%s
+G a e
+G c Z b b [main standard 4 11 none]
+G r c none [main standard 4 11 none] [topla hesap 4 15 none]
+X 1 ada.ads
+18K9*Ada 22e8 16|1r6 1r23 2r6 2r31
+X 3 a-inteio.ads
+18K13*Integer_Text_IO[11|46] 16|2w10 2r35
+X 10 a-textio.ads
+58K13*Text_IO 785e16 16|1w10 1r27
+515U14*Put 16|10s5 12s5 16s9
+565U14*Put_Line 16|9s5 17s9 19s9
+X 11 a-tiinio.ads
+62U14*Get 16|11s5[3|18] 13s5[3|18]
+X 13 hesap.ads
+2K9*Hesap 10e10 16|3w6 14r13 14r39 15r9
+3I13*Sinir{integer} 16|14r19 14r45
+4U15*Topla 16|15s15
+5i10 Sayi_Bir{3I13} 16|15r22
+6i10 Sayi_Iki{3I13} 16|15r37
+7i10 Sonuc{integer} 16|15r52
+X 16 main.adb
+4U11*Main 4b11 21l5 21t9
+5i5 A{integer} 11m9 14r8 15r34
+6i5 B{integer} 13m9 14r34 15r49
+7i5 S{integer} 15m61 17r32
+
