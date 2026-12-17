@@ -2,22 +2,40 @@ V "GNAT Lib v16"
 P ZX
 
 RN
+RV NO_FLOATING_POINT
 RV NO_IMPLEMENTATION_PRAGMAS
 
-U hesap%b		hesap.adb		aa44d8f5 NE OO PK
+U hesap%b		hesap.adb		fea64df6 NE OO PK
 
-U hesap%s		hesap.ads		8bea34ff EE NE OO PK
+U hesap%s		hesap.ads		777305d2 EE NE OO PK
 
-D hesap.ads		20261215220430 8bea34ff hesap%s
-D hesap.adb		20261215220749 21aeec0a hesap%b
+D hesap.ads		20261216013043 777305d2 hesap%s
+D hesap.adb		20261216012535 89d54824 hesap%b
 D system.ads		20260810200446 e2b7c99d system%s
 G a e
-G c Z s b [topla hesap 4 15 none]
+G c Z s b [carp hesap 5 15 none]
+G c Z s b [topla hesap 11 15 none]
+G c Z s b [cikar hesap 17 15 none]
+G c Z s b [bol hesap 23 15 none]
 X 1 hesap.ads
-2K9*Hesap 10l5 10e10 2|3b14 12l5 12t10
-3I13*Sinir{integer} 5r24 6r24 2|5r25 6r25
-4U15*Topla 5>10 6>10 7<10 2|4b15 11l9 11t14
-5i10 Sayi_Bir{3I13} 8r17 9r26 2|5b10 10r18
-6i10 Sayi_Iki{3I13} 8r28 9r37 2|6b10 10r29
-7i10 Sonuc{integer} 9r18 2|7b10 10m9
+2K9*Hesap 28l5 28e10 2|3b14 36l5 36t10
+3I13*Aralik{integer} 6r17 7r17 12r17 13r17 18r17 19r17 2|5r17 6r17 13r17
+. 14r17 21r17 22r17
+4F13*Aralik_F{float} 24r17 25r17 2|29r17 30r17
+5U15*Carp 6>10 7>10 8<10 2|4b15 11l9 11t13
+6i10 A{3I13} 9r17 9r37 10r22 2|5b10 10r14
+7i10 B{3I13} 9r21 9r41 10r26 2|6b10 10r18
+8i10 C{integer} 10r18 2|7b10 10m9
+11U15*Topla 12>10 13>10 14<10 2|12b15 19l9 19t14
+12i10 A{3I13} 15r17 15r37 16r22 2|13b10 18r14
+13i10 B{3I13} 15r21 15r41 16r26 2|14b10 18r18
+14i10 C{integer} 16r18 2|15b10 18m9
+17U15*Cikar 18>10 19>10 20<10 2|20b15 27l9 27t14
+18i10 A{3I13} 21r17 21r40 22r22 2|21b10 26r14
+19i10 B{3I13} 21r21 21r44 22r26 2|22b10 26r18
+20i10 C{integer} 22r18 2|23b10 26m9
+23U15*Bol 24>10 25>10 26<10 2|28b15 35l9 35t12
+24f10 A{4F13} 2|29b10 34r14
+25f10 B{4F13} 27r17 2|30b10 34r18
+26f10 C{float} 2|31b10 34m9
 
