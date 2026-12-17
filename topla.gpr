@@ -1,0 +1,5 @@
+project Main is
+   for Source_Dirs use (".");
+   for Main use ("topla.adb");
+   for Languages use ("Ada");
+end Main;
