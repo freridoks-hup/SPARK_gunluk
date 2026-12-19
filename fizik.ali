@@ -1,0 +1,24 @@
+V "GNAT Lib v16"
+P ZX
+
+RN
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U fizik%b		fizik.adb		1124fa68 NE OO PK
+
+U fizik%s		fizik.ads		7d8da761 EE NE OO PK
+
+D fizik.ads		20261219212757 7d8da761 fizik%s
+D fizik.adb		20261219211247 6ca95d09 fizik%b
+D system.ads		20260810200446 e2b7c99d system%s
+G a e
+G c Z s b [yukseklik fizik 5 15 none]
+X 1 fizik.ads
+3K9*Fizik 12l5 12e10 2|3b14 13l5 13t10
+4I13*Aralik{integer} 6r18 7r17 8r17 9r19 10r110 10r143 2|5r18 6r17 7r17 8r19
+5U15*Yukseklik 6<10 7>10 8>10 9>10 2|4b15 12l9 12t18
+6i10 H{4I13} 11r22 2|5b10 11m9
+7i10 G{4I13} 10r42 10r95 10r132 11r26 2|6b10 11r14
+8i10 T{4I13} 10r27 10r31 10r59 2|7b10
+9i10 T_T{4I13} 10r21 10r76 10r99 10r136 11r30 2|8b10 11r18
+

@@ -1,68 +1,24 @@
 with Ada.Text_IO; use Ada.Text_IO;
-with Ada.Float_Text_IO; use Ada.Float_Text_IO;
-with Ada.Integer_Text_IO; use Ada.Integer_Text_IO;
-with Hesap;
+with Fizik;
 procedure Main with SPARK_Mode => Off is
-    One : Integer;
-    Two : Integer;
-    Output : Integer;
-    Secim : Character;
-    One_F : Float;
-    Two_F : Float;
-    Output_F : Float;
+    package Int_IO is new Ada.Text_IO.Integer_IO (Integer); use Int_IO;
+    User_H : Integer;
+    User_G : Integer;
+    User_T : Integer;
+    User_T_T : Integer;
 begin
-    Put_Line("Hesap APP");
-    Put("Toplama(T) / Carpma(C) / Cikar(I) / Bol(B)");
-    Get(Secim);
-    if Secim = 'C' then
-        Put("1. sayiyi giriniz, ");
-        Get(One);
-        Put("2. sayiyi giriniz, ");
-        Get(Two);
-        if One in Hesap.Aralik and then Two in Hesap.Aralik then
-            Hesap.Carp(A => One, B => Two, C => Output);
-            Put("Sonuc: ");
-            Put_Line(Integer'Image(Output));
-        else 
-            Put_Line("Gecersiz islem..");
-        end if;
-    elsif Secim = 'T' then
-        Put("1. sayiyi giriniz, ");
-        Get(One);
-        Put("2. sayiyi giriniz, ");
-        Get(Two);
-        if One in Hesap.Aralik and then Two in Hesap.Aralik then
-            Hesap.Topla(A => One, B => Two, C => Output);
-            Put("Sonuc: ");
-            Put_Line(Integer'Image(Output));
-        else 
-            Put_Line("Gecersiz islem..");
-        end if;
-    elsif Secim = 'I' then
-        Put("1. sayiyi giriniz, ");
-        Get(One);
-        Put("2. sayiyi giriniz, ");
-        Get(Two);
-        if One in Hesap.Aralik and then Two in Hesap.Aralik then
-            Hesap.Cikar(A => One, B => Two, C => Output);
-            Put("Sonuc: ");
-            Put_Line(Integer'Image(Output));
-        else 
-            Put_Line("Gecersiz islem..");
-        end if;
-    elsif Secim = 'B' then
-        Put("1. sayiyi giriniz, ");
-        Get(One_F);
-        Put("2. sayiyi giriniz, ");
-        Get(Two_F);
-        if One_F in Hesap.Aralik_F and then Two_F in Hesap.Aralik_F then
-            Hesap.Bol(A => One_F, B => Two_F, C => Output_F);
-            Put("Sonuc: ");
-            Put_Line(Float'Image(Output_F));
-        else 
-            Put_Line("Gecersiz islem..");
-        end if;
+    Put_Line("FİZİK MOTORU");
+    Put_Line("Yukseklik (H) bulma.");
+    Put("Yer Cekimi (G) giriniz, ");
+    Get(User_G);
+    Put("Zaman (T) giriniz, ");
+    Get(User_T);
+    User_T_T := User_T * User_T ;
+    if User_G in Fizik.Aralik and then User_T in Fizik.Aralik and then User_T_T in Fizik.Aralik then
+        Fizik.Yukseklik(H => User_H, G => User_G, T => User_T, T_T => User_T_T);
+        Put("Sonuc: ");
+        Put_Line(Integer'Image(User_H));
     else
-        Put_Line("Tanımsız sayi..");
+        Put_Line("Gecersiz islem.");
     end if;
 end Main;

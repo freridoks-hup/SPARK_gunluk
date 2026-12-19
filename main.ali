@@ -3,24 +3,40 @@ M P W=b
 P ZX
 
 RN
-RV NO_FLOATING_POINT
+RV NO_DIRECT_BOOLEAN_OPERATORS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTIONS
 RV NO_IO
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DYNAMIC_SIZED_OBJECTS
 RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
 
-U main%b		main.adb		4b8adf64 NE OO SU
+U main%b		main.adb		8ab5dbd5 NE OO SU
 W ada%s			ada.ads			ada.ali
-W ada.float_text_io%s	a-flteio.ads		a-flteio.ali
-W ada.integer_text_io%s	a-inteio.ads		a-inteio.ali
+Z ada.exceptions%s	a-except.adb		a-except.ali
 Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
 W ada.text_io%s		a-textio.adb		a-textio.ali
-W hesap%s		hesap.adb		hesap.ali
-Z system.img_flt%s	s-imgflt.ads		s-imgflt.ali
+W ada.text_io.generic_aux%s  a-tigeau.adb	a-tigeau.ali
+Z ada.text_io.integer_aux%s
+Z ada.text_io.integer_io%s
+W fizik%s		fizik.adb		fizik.ali
+W system%s		system.ads		system.ali
+W system.img_biu%s	s-imgbiu.ads		s-imgbiu.ali
 Z system.img_int%s	s-imgint.ads		s-imgint.ali
+W system.img_llb%s	s-imgllb.ads		s-imgllb.ali
+W system.img_lli%s	s-imglli.ads		s-imglli.ali
+W system.img_lllb%s	s-imglllb.ads		s-imglllb.ali
+W system.img_llli%s	s-imgllli.ads		s-imgllli.ali
+W system.img_lllw%s	s-imglllw.ads		s-imglllw.ali
+W system.img_llw%s	s-imgllw.ads		s-imgllw.ali
+W system.img_wiu%s	s-imgwiu.ads		s-imgwiu.ali
+W system.val_int%s	s-valint.ads		s-valint.ali
+W system.val_lli%s	s-vallli.ads		s-vallli.ali
+W system.val_llli%s	s-valllli.ads		s-valllli.ali
 
 D ada.ads		20260810200446 76789da1 ada%s
 D a-except.ads		20260810200446 8699d7ff ada.exceptions%s
-D a-flteio.ads		20260810200446 e18a47a0 ada.float_text_io%s
-D a-inteio.ads		20260810200446 f64b89a4 ada.integer_text_io%s
 D a-ioexce.ads		20260810200446 40018c65 ada.io_exceptions%s
 D a-stream.ads		20260810200446 cb01a8f8 ada.streams%s
 D a-string.ads		20260810200446 90ac6797 ada.strings%s
@@ -28,25 +44,33 @@ D a-sttebu.ads		20260810200446 f1ad67a2 ada.strings.text_buffers%s
 D a-stuten.ads		20260810200446 c6ced0ae ada.strings.utf_encoding%s
 D a-tags.ads		20260810200446 2dbf449c ada.tags%s
 D a-textio.ads		20260810200446 34ef47de ada.text_io%s
-D a-tiflio.ads		20260810200446 48a0360d ada.text_io.float_io%s
+D a-tigeau.ads		20260810200446 e643cdf3 ada.text_io.generic_aux%s
+D a-tiinau.ads		20260810200446 3ca4fcff ada.text_io.integer_aux%s
+D a-tiinau.adb		20260810200446 199a0c7a ada.text_io.integer_aux%b
 D a-tiinio.ads		20260810200446 76699c8f ada.text_io.integer_io%s
+D a-tiinio.adb		20260810200446 b79731f4 ada.text_io.integer_io%b
 D a-unccon.ads		20260810200446 0e9b276f ada.unchecked_conversion%s
-D hesap.ads		20261216013043 777305d2 hesap%s
+D fizik.ads		20261219212757 7d8da761 fizik%s
 D interfac.ads		20260810200446 9111f9c1 interfaces%s
 D i-cstrea.ads		20260810200446 ffd01b9d interfaces.c_streams%s
-D main.adb		20261216012253 1fd7536c main%b
+D main.adb		20261219212400 c3d73b6a main%b
 D system.ads		20260810200446 e2b7c99d system%s
 D s-crtl.ads		20260810200446 823b6536 system.crtl%s
 D s-exctab.ads		20260810200446 91bef6ef system.exception_table%s
 D s-ficobl.ads		20260810200446 dc5161d4 system.file_control_block%s
+D s-imageb.ads		20260810200446 3953e0e6 system.image_b%s
 D s-imagei.ads		20260810200446 11a376a2 system.image_i%s
-D s-imager.ads		20260810200446 45c7157d system.image_r%s
-D s-imageu.ads		20260810200446 95851461 system.image_u%s
-D s-imgflt.ads		20260810200446 d12816b5 system.img_flt%s
+D s-imagew.ads		20260810200446 9d2dd267 system.image_w%s
+D s-imgbiu.ads		20260810200446 0a8e1c41 system.img_biu%s
 D s-imgint.ads		20260810200446 86836590 system.img_int%s
-D s-imguns.ads		20260810200446 34f2a7d6 system.img_uns%s
+D s-imgllb.ads		20260810200446 47d0db9f system.img_llb%s
+D s-imglli.ads		20260810200446 29d6e8e4 system.img_lli%s
+D s-imglllb.ads		20260810200446 30212eed system.img_lllb%s
+D s-imgllli.ads		20260810200446 a5f1df83 system.img_llli%s
+D s-imglllw.ads		20260810200446 9e2b0560 system.img_lllw%s
+D s-imgllw.ads		20260810200446 bf9c9c15 system.img_llw%s
+D s-imgwiu.ads		20260810200446 912a95f2 system.img_wiu%s
 D s-parame.ads		20260810200446 a1aeab5c system.parameters%s
-D s-powflt.ads		20260810200446 a51ab9b8 system.powten_flt%s
 D s-putima.ads		20260810200446 1b989439 system.put_images%s
 D s-secsta.ads		20260810200446 578279f5 system.secondary_stack%s
 D s-soflin.ads		20260810200446 5d88fdea system.soft_links%s
@@ -55,57 +79,40 @@ D s-stalib.ads		20260810200446 1c9580f6 system.standard_library%s
 D s-stoele.ads		20260810200446 ccded4e8 system.storage_elements%s
 D s-traent.ads		20260810200446 c81cbf8c system.traceback_entries%s
 D s-unstyp.ads		20260810200446 fa2a7f59 system.unsigned_types%s
+D s-valint.ads		20260810200446 9081ae83 system.val_int%s
+D s-vallli.ads		20260810200446 b00d83a1 system.val_lli%s
+D s-valllli.ads		20260810200446 9b7fe923 system.val_llli%s
+D s-vallllu.ads		20260810200446 e493d873 system.val_lllu%s
+D s-valllu.ads		20260810200446 6c4ea24d system.val_llu%s
+D s-valuns.ads		20260810200446 c639d3c7 system.val_uns%s
+D s-valuei.ads		20260810200446 75953b98 system.value_i%s
+D s-valueu.ads		20260810200446 099f68d2 system.value_u%s
 D s-wchcon.ads		20260810200446 d9032363 system.wch_con%s
 G a e
-G c Z b b [main standard 5 11 none]
-G r c none [main standard 5 11 none] [carp hesap 5 15 none]
-G r c none [main standard 5 11 none] [topla hesap 11 15 none]
-G r c none [main standard 5 11 none] [cikar hesap 17 15 none]
-G r c none [main standard 5 11 none] [bol hesap 23 15 none]
+G c Z b b [main standard 3 11 none]
+G r c none [main standard 3 11 none] [yukseklik fizik 5 15 none]
 X 1 ada.ads
-18K9*Ada 22e8 18|1r6 1r23 2r6 2r29 3r6 3r31
-X 3 a-flteio.ads
-20K13*Float_Text_IO[12|46] 18|2w10 2r33
-X 4 a-inteio.ads
-18K13*Integer_Text_IO[13|46] 18|3w10 3r35
-X 11 a-textio.ads
-58K13*Text_IO 785e16 18|1w10 1r27
-419U14*Get 18|16s5
-515U14*Put 18|15s5 18s9 20s9 24s13 30s9 32s9 36s13 42s9 44s9 48s13 54s9 56s9
-. 60s13
-565U14*Put_Line 18|14s5 25s13 27s13 37s13 39s13 49s13 51s13 61s13 63s13 66s9
-X 12 a-tiflio.ads
-64U14*Get 18|55s9[3|20] 57s9[3|20]
+18K9*Ada 22e8 19|1r6 1r23 4r27
+X 9 a-textio.ads
+58K13*Text_IO 785e16 19|1w10 1r27 4r31
+515U14*Put 19|12s5 14s5 19s9
+565U14*Put_Line 19|10s5 11s5 20s9 22s9
 X 13 a-tiinio.ads
-62U14*Get 18|19s9[4|18] 21s9[4|18] 31s9[4|18] 33s9[4|18] 43s9[4|18] 45s9[4|18]
-X 15 hesap.ads
-2K9*Hesap 28e10 18|4w6 22r19 22r48 23r13 34r19 34r48 35r13 46r19 46r48 47r13
-. 58r21 58r54 59r13
-3I13*Aralik{integer} 18|22r25 22r54 34r25 34r54 46r25 46r54
-4F13*Aralik_F{float} 18|58r27 58r60
-5U15*Carp 18|23s19
-6i10 A{3I13} 18|23r24
-7i10 B{3I13} 18|23r34
-8i10 C{integer} 18|23r44
-11U15*Topla 18|35s19
-12i10 A{3I13} 18|35r25
-13i10 B{3I13} 18|35r35
-14i10 C{integer} 18|35r45
-17U15*Cikar 18|47s19
-18i10 A{3I13} 18|47r25
-19i10 B{3I13} 18|47r35
-20i10 C{integer} 18|47r45
-23U15*Bol 18|59s19
-24f10 A{4F13} 18|59r23
-25f10 B{4F13} 18|59r35
-26f10 C{float} 18|59r47
-X 18 main.adb
-5U11*Main 5b11 68l5 68t9
-6i5 One{integer} 19m13 22r12 23r29 31m13 34r12 35r30 43m13 46r12 47r30
-7i5 Two{integer} 21m13 22r41 23r39 33m13 34r41 35r40 45m13 46r41 47r40
-8i5 Output{integer} 23m49 25r36 35m50 37r36 47m50 49r36
-9e5 Secim{character} 16m9 17r8 29r11 41r11 53r11
-10f5 One_F{float} 55m13 58r12 59r28
-11f5 Two_F{float} 57m13 58r45 59r40
-12f5 Output_F{float} 59m52 61r34
+46k21*Integer_IO 116e27 19|4r39
+62U14 Get 19|13s5[4] 15s5[4]
+X 16 fizik.ads
+3K9*Fizik 12e10 19|2w6 17r18 17r50 17r84 18r9
+4I13*Aralik{integer} 19|17r24 17r56 17r90
+5U15*Yukseklik 19|18s15
+6i10 H{4I13} 19|18r25
+7i10 G{4I13} 19|18r38
+8i10 T{4I13} 19|18r51
+9i10 T_T{4I13} 19|18r64
+X 19 main.adb
+3U11*Main 3b11 24l5 24t9
+4K13 Int_IO[13|46] 4r65
+5i5 User_H{integer} 18m30 20r32
+6i5 User_G{integer} 13m9 17r8 18r43
+7i5 User_T{integer} 15m9 16r17 16r26 17r40 18r56
+8i5 User_T_T{integer} 16m5 17r72 18r71
 
