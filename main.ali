@@ -12,7 +12,7 @@ RV NO_STANDARD_STORAGE_POOLS
 RV NO_DYNAMIC_SIZED_OBJECTS
 RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
 
-U main%b		main.adb		8ab5dbd5 NE OO SU
+U main%b		main.adb		480b7930 NE OO SU
 W ada%s			ada.ads			ada.ali
 Z ada.exceptions%s	a-except.adb		a-except.ali
 Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
@@ -20,7 +20,6 @@ W ada.text_io%s		a-textio.adb		a-textio.ali
 W ada.text_io.generic_aux%s  a-tigeau.adb	a-tigeau.ali
 Z ada.text_io.integer_aux%s
 Z ada.text_io.integer_io%s
-W fizik%s		fizik.adb		fizik.ali
 W system%s		system.ads		system.ali
 W system.img_biu%s	s-imgbiu.ads		s-imgbiu.ali
 Z system.img_int%s	s-imgint.ads		s-imgint.ali
@@ -34,6 +33,7 @@ W system.img_wiu%s	s-imgwiu.ads		s-imgwiu.ali
 W system.val_int%s	s-valint.ads		s-valint.ali
 W system.val_lli%s	s-vallli.ads		s-vallli.ali
 W system.val_llli%s	s-valllli.ads		s-valllli.ali
+W tren%s		tren.adb		tren.ali
 
 D ada.ads		20260810200446 76789da1 ada%s
 D a-except.ads		20260810200446 8699d7ff ada.exceptions%s
@@ -50,10 +50,9 @@ D a-tiinau.adb		20260810200446 199a0c7a ada.text_io.integer_aux%b
 D a-tiinio.ads		20260810200446 76699c8f ada.text_io.integer_io%s
 D a-tiinio.adb		20260810200446 b79731f4 ada.text_io.integer_io%b
 D a-unccon.ads		20260810200446 0e9b276f ada.unchecked_conversion%s
-D fizik.ads		20261219212757 7d8da761 fizik%s
 D interfac.ads		20260810200446 9111f9c1 interfaces%s
 D i-cstrea.ads		20260810200446 ffd01b9d interfaces.c_streams%s
-D main.adb		20261219212400 c3d73b6a main%b
+D main.adb		20261219222605 4500a7c8 main%b
 D system.ads		20260810200446 e2b7c99d system%s
 D s-crtl.ads		20260810200446 823b6536 system.crtl%s
 D s-exctab.ads		20260810200446 91bef6ef system.exception_table%s
@@ -88,31 +87,34 @@ D s-valuns.ads		20260810200446 c639d3c7 system.val_uns%s
 D s-valuei.ads		20260810200446 75953b98 system.value_i%s
 D s-valueu.ads		20260810200446 099f68d2 system.value_u%s
 D s-wchcon.ads		20260810200446 d9032363 system.wch_con%s
+D tren.ads		20261219222241 39e49926 tren%s
 G a e
 G c Z b b [main standard 3 11 none]
-G r c none [main standard 3 11 none] [yukseklik fizik 5 15 none]
+G r c none [main standard 3 11 none] [tren_fren tren 5 15 none]
 X 1 ada.ads
-18K9*Ada 22e8 19|1r6 1r23 4r27
+18K9*Ada 22e8 18|1r6 1r23 4r27
 X 9 a-textio.ads
-58K13*Text_IO 785e16 19|1w10 1r27 4r31
-515U14*Put 19|12s5 14s5 19s9
-565U14*Put_Line 19|10s5 11s5 20s9 22s9
+58K13*Text_IO 785e16 18|1w10 1r27 4r31
+515U14*Put 18|12s5 14s5 20s9
+565U14*Put_Line 18|11s5 21s9 23s9
 X 13 a-tiinio.ads
-46k21*Integer_IO 116e27 19|4r39
-62U14 Get 19|13s5[4] 15s5[4]
-X 16 fizik.ads
-3K9*Fizik 12e10 19|2w6 17r18 17r50 17r84 18r9
-4I13*Aralik{integer} 19|17r24 17r56 17r90
-5U15*Yukseklik 19|18s15
-6i10 H{4I13} 19|18r25
-7i10 G{4I13} 19|18r38
-8i10 T{4I13} 19|18r51
-9i10 T_T{4I13} 19|18r64
-X 19 main.adb
-3U11*Main 3b11 24l5 24t9
+46k21*Integer_IO 116e27 18|4r39
+62U14 Get 18|13s5[4] 15s5[4]
+X 18 main.adb
+3U11*Main 3b11 25l5 25t9
 4K13 Int_IO[13|46] 4r65
-5i5 User_H{integer} 18m30 20r32
-6i5 User_G{integer} 13m9 17r8 18r43
-7i5 User_T{integer} 15m9 16r17 16r26 17r40 18r56
-8i5 User_T_T{integer} 16m5 17r72 18r71
+5i5 Usr_Tren_Paydasi{integer} 17m5 18r117 19r40
+6i5 Usr_Yavaslama{integer} 15m9 17r29 18r40 19r71
+7i5 Usr_Hiz{integer} 13m9 16r23 16r33 18r8 19r93
+8i5 Usr_Hiz_Karesi{integer} 16m5 18r78 19r116
+9i5 Usr_Mesafe{integer} 19m142 21r32
+X 53 tren.ads
+3K9*Tren 18|2w6 18r19 18r57 18r96 18r137 19r9 53|13e9
+4I13*Aralik{integer} 18|18r24 18r62 18r101 18r142
+5U15*Tren_Fren 18|19s14
+6i10 Tren_Paydasi{4I13} 18|19r24
+7i10 Yavaslama{4I13} 18|19r58
+8i10 Hiz{4I13} 18|19r86
+9i10 Hiz_Karesi{4I13} 18|19r102
+10i10 Mesafe{4I13} 18|19r132
 

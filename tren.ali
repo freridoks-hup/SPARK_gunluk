@@ -1,0 +1,26 @@
+V "GNAT Lib v16"
+P ZX
+
+RN
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U tren%b		tren.adb		0776096d NE OO PK
+
+U tren%s		tren.ads		39e49926 EE NE OO PK
+
+D system.ads		20260810200446 e2b7c99d system%s
+D tren.ads		20261219222241 39e49926 tren%s
+D tren.adb		20261219221633 3e92904b tren%b
+G a e
+G c Z s b [tren_fren tren 5 15 none]
+X 2 tren.ads
+3K9*Tren 13l5 13e9 3|2b14 13l5 13t9
+4I13*Aralik{integer} 6r28 7r25 8r19 9r26 10r23 11r214 11r265 3|4r28 5r25
+. 6r19 7r26 8r23
+5U15*Tren_Fren 6>10 7>10 8>10 9>10 10<10 3|3b15 12l9 12t18
+6i10 Tren_Paydasi{4I13} 11r53 11r134 11r198 11r249 12r44 3|4b10 11r32
+7i10 Yavaslama{4I13} 11r72 11r161 3|5b10
+8i10 Hiz{4I13} 11r34 11r40 11r91 3|6b10
+9i10 Hiz_Karesi{4I13} 11r21 11r109 11r185 11r236 12r31 3|7b10 11r19
+10i10 Mesafe{4I13} 12r22 3|8b10 11m9
+
